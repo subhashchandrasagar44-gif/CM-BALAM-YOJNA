@@ -1,0 +1,1468 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CM BALAM Yojana | मुख्यमंत्री बराबर लग्न अभियान मदद योजना - उत्तर प्रदेश ई-पोर्टल</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Noto Sans Devanagari for crisp Hindi + English typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Inter"', '"Noto Sans Devanagari"', 'sans-serif'],
+          },
+          colors: {
+            saffron: '#FF6B00',
+            indiaGreen: '#138808',
+            govNavy: '#002B5B',
+            govLight: '#F4F7FB',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    /* Smooth scrolling & marquee animation */
+    html {
+      scroll-behavior: smooth;
+    }
+    .marquee-container {
+      overflow: hidden;
+      white-space: nowrap;
+      position: relative;
+    }
+    .marquee-content {
+      display: inline-block;
+      padding-left: 100%;
+      animation: marquee 28s linear infinite;
+    }
+    .marquee-container:hover .marquee-content {
+      animation-play-state: paused;
+    }
+    @keyframes marquee {
+      0% { transform: translate(0, 0); }
+      100% { transform: translate(-100%, 0); }
+    }
+    /* Tricolor strip */
+    .tricolor-bar {
+      height: 5px;
+      background: linear-gradient(90deg, #FF9933 0%, #FF9933 33.33%, #FFFFFF 33.33%, #FFFFFF 66.66%, #138808 66.66%, #138808 100%);
+    }
+    /* Print styling for Registration Card */
+    @media print {
+      body * {
+        visibility: hidden;
+      }
+      #receipt-section, #receipt-section * {
+        visibility: visible;
+      }
+      #receipt-section {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        box-shadow: none !important;
+        border: 2px solid #002B5B !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-govLight text-slate-800 font-sans antialiased">
+
+  <!-- Tricolor Top Bar -->
+  <div class="tricolor-bar w-full"></div>
+
+  <!-- 1. Top Government Bar -->
+  <header class="bg-govNavy text-white shadow-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-col sm:flex-row justify-between items-center gap-2 text-xs sm:text-sm border-b border-blue-900">
+      <div class="flex items-center gap-2 font-medium">
+        <span>उत्तर प्रदेश सरकार</span>
+        <span class="text-blue-300">|</span>
+        <span>Government of Uttar Pradesh</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <span class="bg-white/15 text-blue-100 border border-white/25 px-3 py-0.5 rounded-full font-medium text-xs tracking-wide">
+          आधिकारिक ई-पोर्टल | Official e-Portal
+        </span>
+      </div>
+    </div>
+
+    <!-- Main Branding Header -->
+    <div class="bg-white text-govNavy">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col md:flex-row justify-between items-center gap-4">
+        <div class="flex items-center gap-3.5">
+          <!-- Formal Official-Style Emblem SVG -->
+          <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-gradient-to-br from-orange-50 to-green-50 border-2 border-govNavy flex items-center justify-center shadow-inner shrink-0">
+            <svg class="w-10 h-10 text-govNavy" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="32" r="28" stroke="#002B5B" stroke-width="2.5" stroke-dasharray="4 2"/>
+              <path d="M32 16C26 16 20 21 20 27C20 36 32 45 32 45C32 45 44 36 44 27C44 21 38 16 32 16Z" fill="#FF6B00" opacity="0.9"/>
+              <circle cx="32" cy="26" r="5" fill="white"/>
+              <path d="M18 48C22 52 42 52 46 48" stroke="#138808" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="32" cy="10" r="2.5" fill="#138808"/>
+            </svg>
+          </div>
+          <div>
+            <h1 class="text-xl sm:text-2xl font-extrabold leading-tight text-govNavy">
+              सीएम बलम योजना <span class="text-saffron">(CM BALAM)</span>
+            </h1>
+            <p class="text-xs sm:text-sm font-semibold text-slate-600">
+              मुख्यमंत्री बराबर लग्न अभियान मदद योजना
+            </p>
+            <p class="text-[11px] text-slate-500 hidden sm:block">
+              विभाग: सामाजिक कल्याण एवं विवाह सहायता निदेशालय, उत्तर प्रदेश
+            </p>
+          </div>
+        </div>
+
+        <!-- Navigation Links -->
+        <nav class="flex flex-wrap justify-center gap-2 sm:gap-2.5 text-sm font-semibold">
+          <a href="#" class="px-3 py-1.5 rounded-lg hover:bg-blue-50 text-govNavy transition">मुख्य पृष्ठ</a>
+          <a href="#benefits" class="px-3 py-1.5 rounded-lg hover:bg-blue-50 text-govNavy transition">योजना विवरण</a>
+          <a href="#eligibility" class="px-3 py-1.5 rounded-lg hover:bg-blue-50 text-govNavy transition">पात्रता</a>
+          <a href="#apply" class="px-3.5 py-1.5 rounded-lg bg-saffron text-white hover:bg-orange-600 shadow transition">आवेदन करें</a>
+          <a href="#status-tracker" class="px-3 py-1.5 rounded-lg hover:bg-blue-50 text-govNavy transition">स्थिति जांचें</a>
+          <a href="#muhurat-calculator" class="px-3 py-1.5 rounded-lg hover:bg-blue-50 text-govNavy transition">मुहूर्त / शुभ तिथि</a>
+          <a href="#about" class="px-3 py-1.5 rounded-lg hover:bg-blue-50 text-govNavy transition">हमारे बारे में</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- 3. Announcement Ticker -->
+  <div class="bg-blue-50 border-y border-blue-200 text-govNavy py-2 flex items-center text-sm font-medium">
+    <div class="bg-govNavy text-white px-3 py-0.5 text-xs font-bold uppercase tracking-wider ml-3 rounded shrink-0 flex items-center gap-1 shadow-sm">
+      <i data-lucide="megaphone" class="w-3.5 h-3.5"></i> सूचना
+    </div>
+    <div class="marquee-container flex-1 ml-2">
+      <div class="marquee-content">
+        महत्वपूर्ण सूचना: आवेदन प्रक्रिया पूर्णतः निःशुल्क और ऑनलाइन है। केवल आधिकारिक ई-पोर्टल के माध्यम से ही पंजीकरण करें। &nbsp;&nbsp;•&nbsp;&nbsp;
+        पात्रता शर्त: उत्तर प्रदेश के स्थायी निवासी एवं न्यूनतम 21 वर्ष की आयु पूर्ण कर चुके अविवाहित आवेदक ही आवेदन के पात्र हैं। &nbsp;&nbsp;•&nbsp;&nbsp;
+        सत्यापन: आवेदन जमा करने के उपरांत संबंधित तहसील स्तर पर दस्तावेज़ों का सत्यापन किया जाएगा। &nbsp;&nbsp;•&nbsp;&nbsp;
+        हेल्पलाइन: किसी भी तकनीकी सहायता हेतु आधिकारिक संपर्क अनुभाग का उपयोग करें।
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Hero Section -->
+  <section class="relative bg-gradient-to-br from-govNavy via-blue-900 to-slate-900 text-white overflow-hidden">
+    <!-- Subtle decorative background circles -->
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-saffron opacity-15 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-indiaGreen opacity-15 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 relative z-10 flex flex-col lg:flex-row items-center gap-10">
+      <div class="flex-1 text-center lg:text-left">
+        <span class="inline-flex items-center gap-1.5 bg-white/10 border border-white/20 backdrop-blur-sm text-amber-300 px-3.5 py-1 rounded-full text-xs font-semibold mb-5">
+          <i data-lucide="landmark" class="w-3.5 h-3.5"></i> उत्तर प्रदेश राज्य पहल • 2026-27
+        </span>
+        <h2 class="text-3xl sm:text-5xl font-extrabold leading-tight tracking-tight">
+          सीएम बलम योजना <br class="hidden sm:block" />
+          <span class="text-amber-400">(CM BALAM Yojana)</span>
+        </h2>
+        <p class="mt-4 text-lg sm:text-xl text-blue-100 font-medium max-w-2xl mx-auto lg:mx-0">
+          मुख्यमंत्री बराबर लग्न अभियान मदद योजना — उत्तर प्रदेश के पात्र परिवारों एवं युवाओं हेतु सुव्यवस्थित, पारदर्शी एवं सम्मानजनक विवाह सहायता तथा समन्वय मंच।
+        </p>
+
+        <div class="mt-8 flex flex-col sm:flex-row justify-center lg:justify-start gap-4">
+          <a href="#apply" class="inline-flex items-center justify-center gap-2 bg-saffron hover:bg-orange-600 text-white font-bold px-7 py-3.5 rounded-xl shadow-lg shadow-orange-900/30 transition transform hover:-translate-y-0.5 text-base">
+            <i data-lucide="file-signature" class="w-5 h-5"></i>
+            ऑनलाइन आवेदन करें (Apply Now)
+          </a>
+          <a href="#eligibility" class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/30 text-white font-semibold px-7 py-3.5 rounded-xl backdrop-blur-sm transition text-base">
+            <i data-lucide="check-circle-2" class="w-5 h-5"></i>
+            पात्रता जांचें (Check Eligibility)
+          </a>
+        </div>
+      </div>
+
+      <!-- Hero Stats Card -->
+      <div class="w-full max-w-md bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-6 shadow-2xl">
+        <h3 class="text-sm font-bold uppercase tracking-wider text-amber-300 mb-4 flex items-center gap-2">
+          <i data-lucide="bar-chart-3" class="w-4 h-4"></i> योजना पोर्टल आंकड़े
+        </h3>
+        <div class="grid grid-cols-2 gap-4">
+          <div class="bg-white/10 rounded-xl p-4">
+            <div class="text-2xl sm:text-3xl font-extrabold text-white">75</div>
+            <div class="text-xs text-blue-200 mt-1">सक्रिय जिले (उत्तर प्रदेश)</div>
+          </div>
+          <div class="bg-white/10 rounded-xl p-4">
+            <div class="text-2xl sm:text-3xl font-extrabold text-amber-400">100%</div>
+            <div class="text-xs text-blue-200 mt-1">डिजिटल एवं पारदर्शी प्रक्रिया</div>
+          </div>
+          <div class="bg-white/10 rounded-xl p-4">
+            <div class="text-2xl sm:text-3xl font-extrabold text-green-300">5-चरण</div>
+            <div class="text-xs text-blue-200 mt-1">दस्तावेज़ एवं क्षेत्रीय सत्यापन</div>
+          </div>
+          <div class="bg-white/10 rounded-xl p-4">
+            <div class="text-2xl sm:text-3xl font-extrabold text-white">निःशुल्क</div>
+            <div class="text-xs text-blue-200 mt-1">ऑनलाइन पंजीकरण सेवा</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Key Benefits Cards -->
+  <section id="benefits" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+    <div class="text-center max-w-2xl mx-auto mb-10">
+      <span class="text-saffron font-bold text-xs uppercase tracking-widest">योजना विवरण</span>
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-govNavy mt-1">मुख्य सेवाएँ एवं लाभ (Key Benefits)</h2>
+      <p class="text-slate-600 mt-2 text-sm sm:text-base">पात्र आवेदकों को व्यवस्थित पंजीकरण, सत्यापन, परामर्श एवं विवाह सहायता समन्वय की सुविधा।</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <!-- Card 1 -->
+      <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 hover:shadow-md transition relative overflow-hidden">
+        <div class="h-1.5 w-full bg-saffron absolute top-0 left-0"></div>
+        <div class="w-12 h-12 rounded-xl bg-orange-100 text-saffron flex items-center justify-center mb-4">
+          <i data-lucide="file-check-2" class="w-6 h-6"></i>
+        </div>
+        <h3 class="text-xl font-bold text-govNavy">सुव्यवस्थित पंजीकरण एवं सत्यापन</h3>
+        <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+          उत्तर प्रदेश के सभी 75 जिलों, तहसीलों और ग्राम/नगरों के लिए एकीकृत ऑनलाइन पंजीकरण प्रणाली तथा <strong>पारदर्शी दस्तावेज़ सत्यापन</strong>।
+        </p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 hover:shadow-md transition relative overflow-hidden">
+        <div class="h-1.5 w-full bg-govNavy absolute top-0 left-0"></div>
+        <div class="w-12 h-12 rounded-xl bg-blue-100 text-govNavy flex items-center justify-center mb-4">
+          <i data-lucide="users" class="w-6 h-6"></i>
+        </div>
+        <h3 class="text-xl font-bold text-govNavy">परामर्श एवं मार्गदर्शन सेवा</h3>
+        <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+          पंजीकृत आवेदकों एवं उनके परिवारों हेतु आपसी समन्वय, पारिवारिक जिम्मेदारी और सफल गृहस्थ जीवन के लिए <strong>निःशुल्क परामर्श सत्र</strong>।
+        </p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 hover:shadow-md transition relative overflow-hidden">
+        <div class="h-1.5 w-full bg-indiaGreen absolute top-0 left-0"></div>
+        <div class="w-12 h-12 rounded-xl bg-green-100 text-indiaGreen flex items-center justify-center mb-4">
+          <i data-lucide="shield-check" class="w-6 h-6"></i>
+        </div>
+        <h3 class="text-xl font-bold text-govNavy">दहेज-मुक्त विवाह सहायता समन्वय</h3>
+        <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+          सामाजिक कुरीतियों के उन्मूलन और <strong>दहेज-मुक्त एवं सम्मानजनक विवाह</strong> को प्रोत्साहित करने हेतु आधिकारिक समन्वय एवं प्रमाणन।
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Interactive Eligibility Checker -->
+  <section id="eligibility" class="bg-white border-y border-slate-200 py-14">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-8">
+        <span class="text-indiaGreen font-bold text-xs uppercase tracking-widest">त्वरित पात्रता परीक्षण</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-govNavy mt-1">पात्रता जांचें (Eligibility Checker)</h2>
+        <p class="text-slate-600 mt-2 text-sm">नीचे दिए गए मानदंडों के आधार पर जांचें कि आप इस योजना में आवेदन के लिए पात्र हैं या नहीं।</p>
+      </div>
+
+      <div class="bg-govLight rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm">
+        <form id="eligibility-form" class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <div>
+            <label for="elig-age" class="block text-sm font-semibold text-govNavy mb-1.5">आवेदक की आयु (न्यूनतम 21 वर्ष)</label>
+            <input type="number" id="elig-age" min="18" max="75" placeholder="उदा. 25" required class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:ring-2 focus:ring-govNavy focus:border-govNavy outline-none bg-white" />
+          </div>
+
+          <div>
+            <label for="elig-state" class="block text-sm font-semibold text-govNavy mb-1.5">स्थायी निवास राज्य (Domicile State)</label>
+            <select id="elig-state" required class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:ring-2 focus:ring-govNavy focus:border-govNavy outline-none bg-white">
+              <option value="UP">उत्तर प्रदेश (Uttar Pradesh)</option>
+              <option value="Other">अन्य राज्य (Other State)</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="elig-marital" class="block text-sm font-semibold text-govNavy mb-1.5">वैवाहिक स्थिति (Marital Status)</label>
+            <select id="elig-marital" required class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:ring-2 focus:ring-govNavy focus:border-govNavy outline-none bg-white">
+              <option value="Unmarried">अविवाहित (Unmarried)</option>
+              <option value="Married">विवाहित (Married)</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="elig-idproof" class="block text-sm font-semibold text-govNavy mb-1.5">वैध पहचान पत्र (Valid ID Proof)</label>
+            <select id="elig-idproof" required class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:ring-2 focus:ring-govNavy focus:border-govNavy outline-none bg-white">
+              <option value="Yes">उपलब्ध है (आधार / मतदाता पहचान पत्र)</option>
+              <option value="No">उपलब्ध नहीं है</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="elig-family" class="block text-sm font-semibold text-govNavy mb-1.5">परिवार से आवेदन संख्या (One per Family)</label>
+            <select id="elig-family" required class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:ring-2 focus:ring-govNavy focus:border-govNavy outline-none bg-white">
+              <option value="First">परिवार से प्रथम आवेदन (1st Applicant)</option>
+              <option value="Already">परिवार से पूर्व में आवेदन किया जा चुका है</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="elig-dahej" class="block text-sm font-semibold text-govNavy mb-1.5">दहेज-मुक्त विवाह घोषणा (Declaration)</label>
+            <select id="elig-dahej" required class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:ring-2 focus:ring-govNavy focus:border-govNavy outline-none bg-white">
+              <option value="Zero">सहमत (दहेज-मुक्त विवाह प्रतिबद्धता)</option>
+              <option value="No">असहमत</option>
+            </select>
+          </div>
+
+          <div class="sm:col-span-2 pt-2">
+            <button type="submit" class="w-full bg-govNavy hover:bg-blue-900 text-white font-bold py-3 rounded-xl shadow transition flex items-center justify-center gap-2">
+              <i data-lucide="search-check" class="w-5 h-5"></i>
+              पात्रता की जांच करें (Verify Eligibility)
+            </button>
+          </div>
+        </form>
+
+        <!-- Result Box -->
+        <div id="eligibility-result" class="hidden mt-6 p-5 rounded-xl border text-sm font-medium transition"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. How to Apply / Process Steps -->
+  <section id="process" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+    <div class="text-center max-w-2xl mx-auto mb-10">
+      <span class="text-govNavy font-bold text-xs uppercase tracking-widest">आवेदन प्रक्रिया</span>
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-govNavy mt-1">आवेदन एवं सत्यापन चरण (4 Steps)</h2>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm text-center">
+        <div class="w-10 h-10 rounded-full bg-saffron text-white font-bold flex items-center justify-center mx-auto mb-3 shadow">1</div>
+        <h3 class="font-bold text-govNavy text-base">ऑनलाइन पंजीकरण</h3>
+        <p class="text-xs text-slate-600 mt-1.5">पोर्टल पर व्यक्तिगत, शैक्षणिक एवं स्थायी पते का विवरण सही-सही दर्ज करें।</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm text-center">
+        <div class="w-10 h-10 rounded-full bg-govNavy text-white font-bold flex items-center justify-center mx-auto mb-3 shadow">2</div>
+        <h3 class="font-bold text-govNavy text-base">दस्तावेज़ सत्यापन</h3>
+        <p class="text-xs text-slate-600 mt-1.5">पहचान, आयु और निवास प्रमाण पत्र का संबंधित विभाग द्वारा सत्यापन किया जाएगा।</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm text-center">
+        <div class="w-10 h-10 rounded-full bg-indiaGreen text-white font-bold flex items-center justify-center mx-auto mb-3 shadow">3</div>
+        <h3 class="font-bold text-govNavy text-base">क्षेत्रीय सत्यापन एवं परामर्श</h3>
+        <p class="text-xs text-slate-600 mt-1.5">तहसील स्तर पर क्षेत्रीय जांच एवं परिवारिक परामर्श सत्र का आयोजन होगा।</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm text-center">
+        <div class="w-10 h-10 rounded-full bg-blue-700 text-white font-bold flex items-center justify-center mx-auto mb-3 shadow">4</div>
+        <h3 class="font-bold text-govNavy text-base">अंतिम स्वीकृति एवं समन्वय</h3>
+        <p class="text-xs text-slate-600 mt-1.5">सभी चरण पूर्ण होने पर अंतिम स्वीकृति पत्र एवं समन्वय सहायता प्रदान की जाएगी।</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Interactive Online Application Form -->
+  <section id="apply" class="bg-gradient-to-b from-blue-50 to-govLight py-14 border-t border-slate-200">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-8">
+        <span class="text-saffron font-bold text-xs uppercase tracking-widest">ऑनलाइन पंजीकरण</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-govNavy mt-1">आवेदन फॉर्म (Online Application Form)</h2>
+        <p class="text-slate-600 mt-2 text-sm">कृपया सभी अनिवार्य विवरण सही भरें। सबमिट करने पर आपकी प्रिंटेबल पावती रसीद (Acknowledgment Slip) जनरेट होगी।</p>
+      </div>
+
+      <div class="bg-white rounded-2xl shadow-lg border border-slate-200 overflow-hidden">
+        <div class="bg-govNavy text-white px-6 py-4 flex items-center justify-between">
+          <span class="font-bold text-sm flex items-center gap-2">
+            <i data-lucide="clipboard-list" class="w-4 h-4 text-amber-400"></i> CM BALAM Yojana Registration Form - 2026
+          </span>
+          <span class="text-xs bg-white/15 px-2.5 py-0.5 rounded-full">e-Portal Form</span>
+        </div>
+
+        <form id="application-form" class="p-6 sm:p-8 grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <div>
+            <label for="app-name" class="block text-sm font-semibold text-govNavy mb-1.5">पूरा नाम (Full Name) *</label>
+            <input type="text" id="app-name" required placeholder="उदा. राहुल शर्मा" class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:ring-2 focus:ring-saffron focus:border-saffron outline-none" />
+          </div>
+
+          <div>
+            <label for="app-father" class="block text-sm font-semibold text-govNavy mb-1.5">पिता का नाम (Father's Name) *</label>
+            <input type="text" id="app-father" required placeholder="उदा. श्री रमेश शर्मा" class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:ring-2 focus:ring-saffron focus:border-saffron outline-none" />
+          </div>
+
+          <div>
+            <label for="app-age" class="block text-sm font-semibold text-govNavy mb-1.5">आयु (Age: 21-45 वर्ष) *</label>
+            <input type="number" id="app-age" min="21" max="45" required placeholder="21 से 45 वर्ष" class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:ring-2 focus:ring-saffron focus:border-saffron outline-none" />
+          </div>
+
+          <div>
+            <label for="app-mobile" class="block text-sm font-semibold text-govNavy mb-1.5">मोबाइल नंबर (Mobile Number) *</label>
+            <input type="tel" id="app-mobile" pattern="[0-9]{10}" maxlength="10" required placeholder="10 अंकों का मोबाइल नंबर" class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:ring-2 focus:ring-saffron focus:border-saffron outline-none" />
+          </div>
+
+          <div>
+            <label for="app-education" class="block text-sm font-semibold text-govNavy mb-1.5">शैक्षणिक योग्यता (Education) *</label>
+            <select id="app-education" required class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:ring-2 focus:ring-saffron focus:border-saffron outline-none bg-white">
+              <option value="हाईस्कूल / इंटरमीडिएट (10th / 12th)">हाईस्कूल / इंटरमीडिएट (10th / 12th)</option>
+              <option value="स्नातक (BA / BSc / BCom)">स्नातक (BA / BSc / BCom)</option>
+              <option value="तकनीकी / इंजीनियरिंग (B.Tech / BCA)">तकनीकी / इंजीनियरिंग (B.Tech / BCA)</option>
+              <option value="परास्नातक (MA / MSc / MCA / MBA)">परास्नातक (MA / MSc / MCA / MBA)</option>
+              <option value="डिप्लोमा / व्यावसायिक प्रशिक्षण (ITI)">डिप्लोमा / व्यावसायिक प्रशिक्षण (ITI)</option>
+              <option value="पीएचडी / उच्च शिक्षा">पीएचडी / उच्च शिक्षा</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="app-income" class="block text-sm font-semibold text-govNavy mb-1.5">व्यवसाय / वार्षिक आय वर्ग (Occupation) *</label>
+            <select id="app-income" required class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:ring-2 focus:ring-saffron focus:border-saffron outline-none bg-white">
+              <option value="सरकारी सेवा (State / Central Govt)">सरकारी सेवा (State / Central Govt)</option>
+              <option value="निजी क्षेत्र सेवा (Private Sector)">निजी क्षेत्र सेवा (Private Sector)</option>
+              <option value="स्व-रोजगार / व्यवसाय (Business)">स्व-रोजगार / व्यवसाय (Business)</option>
+              <option value="कृषि एवं संबद्ध क्षेत्र (Agriculture)">कृषि एवं संबद्ध क्षेत्र (Agriculture)</option>
+              <option value="प्रतियोगी परीक्षा अध्ययनरत / अन्य">प्रतियोगी परीक्षा अध्ययनरत / अन्य</option>
+            </select>
+          </div>
+
+          <!-- Address Cascading Section -->
+          <div class="sm:col-span-2 bg-blue-50/60 border border-blue-200 rounded-xl p-4 sm:p-5 space-y-4">
+            <h4 class="text-sm font-extrabold text-govNavy flex items-center gap-2 border-b border-blue-200 pb-2">
+              <i data-lucide="map-pin" class="w-4 h-4 text-saffron"></i> स्थायी पता (Permanent Address - केवल उत्तर प्रदेश)
+            </h4>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <!-- LOCKED State Dropdown -->
+              <div>
+                <label for="app-state" class="block text-sm font-semibold text-govNavy mb-1.5">राज्य (State) <span class="text-xs text-slate-600 font-bold">(निर्धारित)</span></label>
+                <div class="relative">
+                  <select id="app-state" name="state" required disabled class="w-full rounded-xl border border-slate-300 bg-slate-200 text-slate-700 font-bold px-4 py-2.5 pr-10 text-sm cursor-not-allowed appearance-none">
+                    <option value="UP" selected>उत्तर प्रदेश (Uttar Pradesh)</option>
+                  </select>
+                  <i data-lucide="lock" class="w-4 h-4 text-slate-500 absolute right-3 top-3 pointer-events-none"></i>
+                </div>
+                <p class="text-[11px] text-slate-500 mt-1">*यह योजना केवल उत्तर प्रदेश के स्थायी निवासियों के लिए है।</p>
+              </div>
+
+              <!-- District Dropdown (All 75 Districts of UP) -->
+              <div>
+                <label for="app-district" class="block text-sm font-semibold text-govNavy mb-1.5">जिला (District - 75 जिले) *</label>
+                <select id="app-district" name="district" required class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:ring-2 focus:ring-saffron focus:border-saffron outline-none bg-white">
+                  <option value="">-- जिला चुनें (Select District) --</option>
+                </select>
+              </div>
+
+              <!-- Sub-District / Tehsil Dropdown -->
+              <div>
+                <label for="app-subdistrict" class="block text-sm font-semibold text-govNavy mb-1.5">तहसील / उप-जिला (Sub-District) *</label>
+                <select id="app-subdistrict" name="subdistrict" required disabled class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:ring-2 focus:ring-saffron focus:border-saffron outline-none bg-slate-100 disabled:cursor-not-allowed">
+                  <option value="">-- पहले जिला चुनें --</option>
+                </select>
+              </div>
+
+              <!-- Village / Town Dropdown -->
+              <div>
+                <label for="app-village" class="block text-sm font-semibold text-govNavy mb-1.5">ग्राम / नगर / वार्ड (Village / Town) *</label>
+                <select id="app-village" name="village" required disabled class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:ring-2 focus:ring-saffron focus:border-saffron outline-none bg-slate-100 disabled:cursor-not-allowed">
+                  <option value="">-- पहले तहसील चुनें --</option>
+                </select>
+              </div>
+
+              <!-- Optional Custom Village Input -->
+              <div id="custom-village-wrapper" class="sm:col-span-2 hidden">
+                <label for="app-custom-village" class="block text-sm font-semibold text-govNavy mb-1.5">अपने ग्राम / नगर / वार्ड का नाम लिखें *</label>
+                <input type="text" id="app-custom-village" placeholder="उदा. नया पुरवा, वार्ड नं. 5" class="w-full rounded-xl border border-saffron px-4 py-2.5 text-sm focus:ring-2 focus:ring-saffron outline-none bg-white" />
+              </div>
+            </div>
+          </div>
+
+          <div class="sm:col-span-2">
+            <label for="app-talent" class="block text-sm font-semibold text-govNavy mb-1.5">अतिरिक्त विवरण / प्राथमिकताएँ (Additional Details / Preferences) *</label>
+            <input type="text" id="app-talent" required placeholder="उदा. पारिवारिक विवरण, कार्य अनुभव या वैवाहिक प्राथमिकताएँ..." class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:ring-2 focus:ring-saffron focus:border-saffron outline-none" />
+          </div>
+
+          <div class="sm:col-span-2 bg-green-50 border border-green-200 rounded-xl p-4 flex items-start gap-3">
+            <input type="checkbox" id="app-dahej-check" required class="mt-1 w-4 h-4 accent-indiaGreen rounded cursor-pointer" />
+            <label for="app-dahej-check" class="text-sm font-semibold text-green-900 cursor-pointer">
+              स्व-घोषणा: मैं घोषणा करता/करती हूँ कि उपरोक्त सभी जानकारी सत्य है और मैं दहेज-मुक्त एवं सम्मानजनक विवाह के नियमों का पूर्ण पालन करूँगा/करूँगी।
+            </label>
+          </div>
+
+          <div class="sm:col-span-2 pt-2">
+            <button type="submit" class="w-full bg-saffron hover:bg-orange-600 text-white font-bold py-3.5 rounded-xl shadow-md transition flex items-center justify-center gap-2 text-base">
+              <i data-lucide="send" class="w-5 h-5"></i>
+              आवेदन जमा करें एवं पावती रसीद प्राप्त करें
+            </button>
+          </div>
+        </form>
+
+        <!-- Error Message Box -->
+        <div id="form-error" class="hidden mx-6 mb-6 p-3 rounded-lg bg-red-50 border border-red-200 text-red-700 text-sm font-medium"></div>
+      </div>
+
+      <!-- Generated Registration Status Card -->
+      <div id="receipt-section" class="hidden mt-10 bg-white rounded-2xl border-2 border-govNavy shadow-xl overflow-hidden">
+        <div class="tricolor-bar w-full"></div>
+        <div class="bg-govNavy text-white p-5 flex flex-col sm:flex-row justify-between items-center gap-3">
+          <div>
+            <h3 class="text-lg font-extrabold">CM BALAM Yojana - पावती रसीद (Acknowledgment Receipt)</h3>
+            <p class="text-xs text-blue-200">मुख्यमंत्री बराबर लग्न अभियान मदद योजना - उत्तर प्रदेश</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <div class="bg-amber-400 text-govNavy font-extrabold px-3 py-1 rounded-lg text-sm" id="slip-reg-no">
+              UP-BALAM-2026-00000
+            </div>
+            <button type="button" onclick="copyRegNo()" class="bg-white/20 hover:bg-white/30 text-white p-1.5 rounded-lg transition no-print" title="आवेदन संख्या कॉपी करें">
+              <i data-lucide="copy" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="p-6 sm:p-8 space-y-4">
+          <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2 text-xs text-slate-600 bg-slate-50 px-4 py-2.5 rounded-xl border border-slate-200">
+            <span><strong>जमा करने की तिथि एवं समय:</strong> <span id="slip-datetime">-</span></span>
+            <span class="bg-amber-100 text-amber-900 border border-amber-300 font-bold px-2.5 py-0.5 rounded-full">
+              सत्यापन हेतु प्राप्त (Pending Verification)
+            </span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
+            <div class="p-3 bg-slate-50 rounded-xl border border-slate-200">
+              <span class="text-slate-500 block text-xs">आवेदक का नाम / पिता का नाम</span>
+              <span class="font-bold text-govNavy text-base" id="slip-name">-</span>
+              <span class="block text-xs text-slate-600 mt-0.5" id="slip-father">-</span>
+            </div>
+            <div class="p-3 bg-slate-50 rounded-xl border border-slate-200">
+              <span class="text-slate-500 block text-xs">आयु / मोबाइल नंबर</span>
+              <span class="font-bold text-govNavy text-base" id="slip-age-mob">-</span>
+            </div>
+            <div class="p-3 bg-slate-50 rounded-xl border border-slate-200">
+              <span class="text-slate-500 block text-xs">शिक्षा / व्यवसाय</span>
+              <span class="font-bold text-govNavy" id="slip-edu-income">-</span>
+            </div>
+            <div class="p-3 bg-slate-50 rounded-xl border border-slate-200">
+              <span class="text-slate-500 block text-xs">अतिरिक्त विवरण / प्राथमिकताएँ</span>
+              <span class="font-bold text-govNavy" id="slip-talent">-</span>
+            </div>
+            <div class="sm:col-span-2 p-3 bg-blue-50 rounded-xl border border-blue-200">
+              <span class="text-govNavy font-semibold block text-xs mb-0.5">पंजीकृत स्थायी पता (राज्य / जिला / तहसील / ग्राम)</span>
+              <span class="font-bold text-govNavy text-sm" id="slip-address">-</span>
+            </div>
+          </div>
+
+          <div class="p-4 bg-green-50 border border-green-200 rounded-xl flex flex-col sm:flex-row items-center justify-between gap-3">
+            <div>
+              <span class="text-xs font-bold uppercase text-green-900 block">वर्तमान स्थिति (Current Status)</span>
+              <span class="text-base font-extrabold text-green-900">सत्यापन हेतु प्राप्त (Pending Verification)</span>
+            </div>
+            <span class="bg-indiaGreen text-white text-xs font-bold px-3 py-1 rounded-full">✓ स्व-घोषणा सत्यापित</span>
+          </div>
+
+          <div class="flex flex-wrap justify-between items-center pt-4 border-t border-slate-200 gap-3 no-print">
+            <p class="text-xs text-slate-500">कृपया भविष्य के संदर्भ हेतु अपनी आवेदन संख्या सुरक्षित रखें।</p>
+            <div class="flex flex-wrap gap-2">
+              <button type="button" onclick="window.print()" class="px-4 py-2 rounded-lg bg-govNavy hover:bg-blue-900 text-white text-sm font-semibold transition flex items-center gap-1.5">
+                <i data-lucide="printer" class="w-4 h-4"></i> रसीद प्रिंट करें / PDF सेव करें
+              </button>
+              <button type="button" onclick="trackCurrentApplication()" class="px-4 py-2 rounded-lg bg-saffron hover:bg-orange-600 text-white text-sm font-semibold transition flex items-center gap-1.5">
+                <i data-lucide="search" class="w-4 h-4"></i> आवेदन की स्थिति जांचें
+              </button>
+              <button type="button" onclick="resetApplicationForm()" class="px-4 py-2 rounded-lg bg-slate-100 hover:bg-slate-200 text-govNavy text-sm font-semibold transition flex items-center gap-1.5">
+                <i data-lucide="refresh-cw" class="w-4 h-4"></i> नया आवेदन करें
+              </button>
+            </div>
+          </div>
+          <div id="copy-toast" class="hidden text-right text-xs font-bold text-indiaGreen no-print">
+            आवेदन संख्या सफलतापूर्वक कॉपी कर ली गई है।
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feature 1: Application Status Tracker ('आवेदन स्थिति जांचें') -->
+  <section id="status-tracker" class="bg-white border-t border-slate-200 py-14">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-8">
+        <span class="text-govNavy font-bold text-xs uppercase tracking-widest">ऑनलाइन ट्रैकिंग</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-govNavy mt-1">आवेदन स्थिति जांचें (Status Tracker)</h2>
+        <p class="text-slate-600 mt-2 text-sm">अपनी आवेदन संख्या (<strong>BALAM-UP-2026-XXXX</strong>) या पंजीकृत मोबाइल नंबर दर्ज करके सत्यापन की स्थिति देखें।</p>
+      </div>
+
+      <div class="bg-govLight rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm">
+        <form id="status-form" class="flex flex-col sm:flex-row gap-3">
+          <div class="flex-1">
+            <label for="status-input" class="sr-only">आवेदन संख्या या मोबाइल नंबर</label>
+            <input type="text" id="status-input" required placeholder="आवेदन संख्या (BALAM-UP-2026-XXXX) या 10 अंकों का मोबाइल नंबर" class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm focus:ring-2 focus:ring-govNavy focus:border-govNavy outline-none bg-white" />
+          </div>
+          <button type="submit" class="bg-govNavy hover:bg-blue-900 text-white font-bold px-6 py-3 rounded-xl shadow transition flex items-center justify-center gap-2 shrink-0">
+            <i data-lucide="search" class="w-4 h-4"></i>
+            स्थिति जांचें
+          </button>
+        </form>
+
+        <!-- Status Result Area -->
+        <div id="status-result" class="hidden mt-8 bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm">
+          <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 pb-4 border-b border-slate-200">
+            <div>
+              <span class="text-xs text-slate-500 block">आवेदन संख्या / संदर्भ आईडी</span>
+              <span class="text-lg font-extrabold text-govNavy" id="track-ref-id">-</span>
+              <span class="block text-xs font-semibold text-saffron mt-0.5" id="track-applicant-name">-</span>
+            </div>
+            <span id="track-overall-badge" class="bg-blue-100 text-govNavy border border-blue-200 text-xs font-bold px-3 py-1 rounded-full">
+              प्रक्रियाधीन (Under Process)
+            </span>
+          </div>
+
+          <!-- 5-Step Progress Stepper -->
+          <div id="status-stepper" class="mt-6 space-y-5">
+            <!-- Dynamically populated by JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feature 2: Muhurat / Shubh Tithi Calculator ('मुहूर्त / शुभ तिथि') -->
+  <section id="muhurat-calculator" class="bg-gradient-to-b from-blue-50/50 to-govLight border-t border-slate-200 py-14">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-8">
+        <span class="text-saffron font-bold text-xs uppercase tracking-widest">तिथि एवं आयोजन मार्गदर्शक</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-govNavy mt-1">शुभ तिथि / मुहूर्त कैलकुलेटर (Shubh Tithi)</h2>
+        <p class="text-slate-600 mt-2 text-sm">अपनी राशि, पसंदीदा मौसम और आयोजन प्राथमिकताओं के आधार पर प्रस्तावित शुभ तिथि विवरण पत्रक प्राप्त करें।</p>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-lg">
+        <form id="muhurat-form" class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <div>
+            <label for="muh-name" class="block text-sm font-semibold text-govNavy mb-1.5">आवेदक का नाम *</label>
+            <input type="text" id="muh-name" required placeholder="उदा. अमित वर्मा" class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:ring-2 focus:ring-saffron focus:border-saffron outline-none" />
+          </div>
+
+          <div>
+            <label for="muh-rashi" class="block text-sm font-semibold text-govNavy mb-1.5">राशि (Zodiac Sign) *</label>
+            <select id="muh-rashi" required class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:ring-2 focus:ring-saffron focus:border-saffron outline-none bg-white">
+              <option value="मेष (Aries)">मेष (Aries)</option>
+              <option value="वृषभ (Taurus)">वृषभ (Taurus)</option>
+              <option value="मिथुन (Gemini)">मिथुन (Gemini)</option>
+              <option value="कर्क (Cancer)">कर्क (Cancer)</option>
+              <option value="सिंह (Leo)">सिंह (Leo)</option>
+              <option value="कन्या (Virgo)">कन्या (Virgo)</option>
+              <option value="तुला (Libra)">तुला (Libra)</option>
+              <option value="वृश्चिक (Scorpio)">वृश्चिक (Scorpio)</option>
+              <option value="धनु (Sagittarius)">धनु (Sagittarius)</option>
+              <option value="मकर (Capricorn)">मकर (Capricorn)</option>
+              <option value="कुंभ (Aquarius)">कुंभ (Aquarius)</option>
+              <option value="मीन (Pisces)">मीन (Pisces)</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="muh-season" class="block text-sm font-semibold text-govNavy mb-1.5">पसंदीदा मौसम (Preferred Season) *</label>
+            <select id="muh-season" required class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:ring-2 focus:ring-saffron focus:border-saffron outline-none bg-white">
+              <option value="winter">शीतकालीन (नवंबर - फरवरी)</option>
+              <option value="spring">वसंत / ग्रीष्मकालीन (मार्च - जून)</option>
+              <option value="monsoon">वर्षाकालीन / शरद (जुलाई - अक्टूबर)</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="muh-preference" class="block text-sm font-semibold text-govNavy mb-1.5">आयोजन का प्रकार (Event Preference) *</label>
+            <select id="muh-preference" required class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:ring-2 focus:ring-saffron focus:border-saffron outline-none bg-white">
+              <option value="traditional">पारंपरिक विवाह समारोह</option>
+              <option value="simple">सादा / पारिवारिक समारोह</option>
+              <option value="registered">पंजीकृत (कोर्ट) विवाह</option>
+            </select>
+          </div>
+
+          <div class="sm:col-span-2 pt-2">
+            <button type="submit" class="w-full bg-indiaGreen hover:bg-green-700 text-white font-bold py-3.5 rounded-xl shadow-md transition flex items-center justify-center gap-2 text-base">
+              <i data-lucide="calendar-check" class="w-5 h-5"></i>
+              प्रस्तावित शुभ तिथि पत्रक जनरेट करें
+            </button>
+          </div>
+        </form>
+
+        <!-- Muhurat Certificate Output -->
+        <div id="muhurat-certificate" class="hidden mt-8 rounded-2xl border-2 border-govNavy bg-white overflow-hidden shadow-md">
+          <div class="bg-govNavy text-white p-4 text-center">
+            <p class="text-xs font-medium uppercase tracking-widest text-blue-200">CM BALAM Yojana - समन्वय मार्गदर्शक</p>
+            <h3 class="text-lg font-extrabold mt-0.5">प्रस्तावित शुभ तिथि एवं विवरण पत्रक</h3>
+          </div>
+          <div class="p-6 space-y-4 text-sm">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-200">
+                <span class="text-xs text-slate-500 block">आवेदक का नाम एवं राशि</span>
+                <span class="font-extrabold text-govNavy text-base" id="cert-name-rashi">-</span>
+              </div>
+              <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-200">
+                <span class="text-xs text-slate-500 block">प्रस्तावित माह / अवधि</span>
+                <span class="font-extrabold text-indiaGreen text-base" id="cert-month">-</span>
+              </div>
+              <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-200">
+                <span class="text-xs text-slate-500 block">अनुशंसित समय अवधि</span>
+                <span class="font-bold text-govNavy" id="cert-time">-</span>
+              </div>
+              <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-200">
+                <span class="text-xs text-slate-500 block">आयोजन सुझाव</span>
+                <span class="font-bold text-govNavy" id="cert-budget">-</span>
+              </div>
+            </div>
+            <div class="bg-blue-50 p-4 rounded-xl border-l-4 border-govNavy shadow-sm">
+              <span class="text-xs font-bold text-govNavy uppercase block mb-1">परामर्श नोट</span>
+              <p class="text-slate-700 font-medium text-sm" id="cert-remark">-</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="about" class="bg-govNavy text-white mt-10">
+    <div class="tricolor-bar w-full"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-sm">
+        <div>
+          <h4 class="font-extrabold text-amber-400 text-base mb-3">सीएम बलम योजना (CM BALAM)</h4>
+          <p class="text-blue-100 leading-relaxed text-xs sm:text-sm">
+            मुख्यमंत्री बराबर लग्न अभियान मदद योजना — उत्तर प्रदेश राज्य के पात्र परिवारों एवं युवाओं हेतु सुव्यवस्थित, पारदर्शी एवं सम्मानजनक विवाह सहायता तथा समन्वय ई-पोर्टल।
+          </p>
+        </div>
+        <div>
+          <h4 class="font-bold text-white text-base mb-3">महत्वपूर्ण लिंक</h4>
+          <ul class="space-y-2 text-blue-200 text-xs sm:text-sm">
+            <li><a href="#benefits" class="hover:text-amber-300 transition">योजना विवरण</a></li>
+            <li><a href="#eligibility" class="hover:text-amber-300 transition">पात्रता जांचें</a></li>
+            <li><a href="#apply" class="hover:text-amber-300 transition">ऑनलाइन आवेदन फॉर्म</a></li>
+            <li><a href="#status-tracker" class="hover:text-amber-300 transition">आवेदन स्थिति जांचें</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold text-white text-base mb-3">नीतियाँ एवं संपर्क</h4>
+          <ul class="space-y-2 text-blue-200 text-xs sm:text-sm">
+            <li><button type="button" onclick="openInfoModal('about')" class="hover:text-amber-300 transition text-left">हमारे बारे में (About Us)</button></li>
+            <li><button type="button" onclick="openInfoModal('privacy')" class="hover:text-amber-300 transition text-left">गोपनीयता नीति (Privacy Policy)</button></li>
+            <li><button type="button" onclick="openInfoModal('disclaimer')" class="hover:text-amber-300 transition text-left">अस्वीकरण (Disclaimer)</button></li>
+            <li><button type="button" onclick="openInfoModal('terms')" class="hover:text-amber-300 transition text-left">नियम एवं शर्तें (Terms & Conditions)</button></li>
+            <li><button type="button" onclick="openInfoModal('contact')" class="hover:text-amber-300 transition text-left">संपर्क करें (Contact Us)</button></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-8 pt-6 border-t border-blue-800 text-center text-xs text-blue-200">
+        © 2026 सामाजिक कल्याण एवं विवाह सहायता निदेशालय, उत्तर प्रदेश। सर्वाधिकार सुरक्षित।
+      </div>
+    </div>
+  </footer>
+
+  <!-- Info Pages Modal Overlay (About, Privacy, Disclaimer, Terms, Contact) -->
+  <div id="info-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/70 backdrop-blur-sm p-4 sm:p-6 no-print" role="dialog" aria-modal="true" aria-labelledby="info-modal-title">
+    <div class="bg-white rounded-2xl shadow-2xl border border-slate-200 w-full max-w-3xl max-h-[85vh] flex flex-col overflow-hidden">
+      <div class="tricolor-bar w-full shrink-0"></div>
+      <!-- Modal Header -->
+      <div class="bg-govNavy text-white px-5 py-4 flex items-center justify-between gap-3 shrink-0">
+        <div class="flex items-center gap-2.5">
+          <i data-lucide="file-text" class="w-5 h-5 text-amber-400 shrink-0"></i>
+          <h3 id="info-modal-title" class="text-base sm:text-lg font-extrabold leading-tight">जानकारी</h3>
+        </div>
+        <button type="button" onclick="closeInfoModal()" class="p-1.5 rounded-lg bg-white/10 hover:bg-white/25 text-white transition" aria-label="बंद करें">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <!-- Modal Scrollable Body -->
+      <div id="info-modal-body" class="p-6 sm:p-8 overflow-y-auto text-sm sm:text-base text-slate-700 leading-relaxed space-y-4">
+        <!-- Dynamic Content Inserted Here -->
+      </div>
+      <!-- Modal Footer -->
+      <div class="bg-slate-50 border-t border-slate-200 px-5 py-3.5 flex flex-wrap justify-between items-center gap-3 shrink-0">
+        <div class="flex flex-wrap gap-2 text-xs">
+          <button type="button" onclick="openInfoModal('about')" class="px-2.5 py-1 rounded-md bg-white border border-slate-300 hover:bg-blue-50 text-govNavy font-semibold transition">हमारे बारे में</button>
+          <button type="button" onclick="openInfoModal('privacy')" class="px-2.5 py-1 rounded-md bg-white border border-slate-300 hover:bg-blue-50 text-govNavy font-semibold transition">गोपनीयता नीति</button>
+          <button type="button" onclick="openInfoModal('disclaimer')" class="px-2.5 py-1 rounded-md bg-white border border-slate-300 hover:bg-blue-50 text-govNavy font-semibold transition">अस्वीकरण</button>
+          <button type="button" onclick="openInfoModal('terms')" class="px-2.5 py-1 rounded-md bg-white border border-slate-300 hover:bg-blue-50 text-govNavy font-semibold transition">नियम एवं शर्तें</button>
+          <button type="button" onclick="openInfoModal('contact')" class="px-2.5 py-1 rounded-md bg-white border border-slate-300 hover:bg-blue-50 text-govNavy font-semibold transition">संपर्क करें</button>
+        </div>
+        <button type="button" onclick="closeInfoModal()" class="px-4 py-1.5 rounded-lg bg-govNavy hover:bg-blue-900 text-white text-sm font-semibold transition">
+          बंद करें (Close)
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Initialize Lucide icons safely
+    if (window.lucide && typeof lucide.createIcons === 'function') {
+      lucide.createIcons();
+    }
+
+    // All 75 Districts of Uttar Pradesh (Hindi with English in parentheses)
+    const upDistricts = [
+      "आगरा (Agra)", "अलीगढ़ (Aligarh)", "अंबेडकर नगर (Ambedkar Nagar)", "अमेठी (Amethi)",
+      "अमरोहा (Amroha)", "औरैया (Auraiya)", "अयोध्या (Ayodhya)", "आजमगढ़ (Azamgarh)",
+      "बागपत (Baghpat)", "बहराइच (Bahraich)", "बलिया (Ballia)", "बलरामपुर (Balrampur)",
+      "बांदा (Banda)", "बाराबंकी (Barabanki)", "बरेली (Bareilly)", "बस्ती (Basti)",
+      "भदोही (Bhadohi)", "बिजनौर (Bijnor)", "बदायूं (Budaun)", "बुलंदशहर (Bulandshahr)",
+      "चंदौली (Chandauli)", "चित्रकूट (Chitrakoot)", "देवरिया (Deoria)", "एटा (Etah)",
+      "इटावा (Etawah)", "फर्रुखाबाद (Farrukhabad)", "फतेहपुर (Fatehpur)", "फिरोजाबाद (Firozabad)",
+      "गौतम बुद्ध नगर (Gautam Buddha Nagar)", "गाजियाबाद (Ghaziabad)", "गाजीपुर (Ghazipur)",
+      "गोंडा (Gonda)", "गोरखपुर (Gorakhpur)", "हमीरपुर (Hamirpur)", "हापुड़ (Hapur)",
+      "हरदोई (Hardoi)", "हाथरस (Hathras)", "जालौन (Jalaun)", "जौनपुर (Jaunpur)",
+      "झांसी (Jhansi)", "कन्नौज (Kannauj)", "कानपुर देहात (Kanpur Dehat)", "कानपुर नगर (Kanpur Nagar)",
+      "कासगंज (Kasganj)", "कौशांबी (Kaushambi)", "कुशीनगर (Kushinagar)", "लखीमपुर खीरी (Lakhimpur Kheri)",
+      "ललितपुर (Lalitpur)", "लखनऊ (Lucknow)", "महराजगंज (Maharajganj)", "महोबा (Mahoba)",
+      "मैनपुरी (Mainpuri)", "मथुरा (Mathura)", "मऊ (Mau)", "मेरठ (Meerut)",
+      "मिर्जापुर (Mirzapur)", "मुरादाबाद (Moradabad)", "मुजफ्फरनगर (Muzaffarnagar)", "पीलीभीत (Pilibhit)",
+      "प्रतापगढ़ (Pratapgarh)", "प्रयागराज (Prayagraj)", "रायबरेली (Raebareli)", "रामपुर (Rampur)",
+      "सहारनपुर (Saharanpur)", "संभल (Sambhal)", "संत कबीर नगर (Sant Kabir Nagar)", "शाहजहांपुर (Shahjahanpur)",
+      "शामली (Shamli)", "श्रावस्ती (Shravasti)", "सिद्धार्थनगर (Siddharthnagar)", "सीतापुर (Sitapur)",
+      "सोनभद्र (Sonbhadra)", "सुल्तानपुर (Sultanpur)", "उन्नाव (Unnao)", "वाराणसी (Varanasi)"
+    ];
+
+    // Real Tehsils (Sub-Districts) for major districts
+    const specificTehsils = {
+      "लखनऊ (Lucknow)": ["लखनऊ सदर (Sadar)", "मलिहाबाद (Malihabad)", "मोहनलालगंज (Mohanlalganj)", "बक्शी का तालाब (BKT)", "सरोजनी नगर (Sarojini Nagar)"],
+      "वाराणसी (Varanasi)": ["वाराणसी सदर (Sadar)", "पिंडरा (Pindra)", "राजातालाब (Rajatalab)", "सेवापुरी (Sewapuri)", "चिरईगांव (Chiraigaon)"],
+      "प्रयागराज (Prayagraj)": ["सदर (Sadar)", "फूलपुर (Phulpur)", "सोरांव (Soraon)", "हंडिया (Handia)", "करछना (Karchhana)", "मेजा (Meja)", "बारा (Bara)", "कोरांव (Koraon)"],
+      "आगरा (Agra)": ["आगरा सदर (Sadar)", "एत्मादपुर (Etmadpur)", "फतेहाबाद (Fatehabad)", "खेरागढ़ (Kheragarh)", "किरावली (Kiraoli)", "बाह (Bah)"],
+      "कानपुर नगर (Kanpur Nagar)": ["कानपुर सदर (Sadar)", "बिल्हौर (Bilhaur)", "घाटमपुर (Ghatampur)", "नरवल (Narwal)"],
+      "गोरखपुर (Gorakhpur)": ["गोरखपुर सदर (Sadar)", "चौरी-चौरा (Chauri-Chaura)", "सहजनवा (Sahjanwa)", "बांसगांव (Bansgaon)", "खजनी (Khajani)", "कैंपियरगंज (Campierganj)", "गोला (Gola)"],
+      "गौतम बुद्ध नगर (Gautam Buddha Nagar)": ["दादरी / नोएडा (Dadri)", "सदर (Sadar)", "जेवर (Jewar)"],
+      "गाजियाबाद (Ghaziabad)": ["गाजियाबाद सदर (Sadar)", "मोदीनगर (Modinagar)", "लोनी (Loni)"],
+      "मेरठ (Meerut)": ["मेरठ सदर (Sadar)", "मवाना (Mawana)", "सरधना (Sardhana)"],
+      "अयोध्या (Ayodhya)": ["अयोध्या सदर (Sadar)", "रुदौली (Rudauli)", "बीकापुर (Bikapur)", "सोहावल (Sohawal)", "मिल्कीपुर (Milkipur)"],
+      "मथुरा (Mathura)": ["मथुरा सदर (Sadar)", "वृंदावन (Vrindavan)", "छाता (Chhata)", "मांट (Mant)", "महावन (Mahavan)", "गोवर्धन (Govardhan)"],
+      "बरेली (Bareilly)": ["बरेली सदर (Sadar)", "आंवला (Aonla)", "बहेड़ी (Baheri)", "फरीदपुर (Faridpur)", "मीरगंज (Mirganj)", "नवाबगंज (Nawabganj)"],
+      "झांसी (Jhansi)": ["झांसी सदर (Sadar)", "मऊरानीपुर (Mauranipur)", "गरौठा (Garautha)", "मोंठ (Moth)", "टहरौली (Tahrauli)"],
+      "अलीगढ़ (Aligarh)": ["कोल (Koil)", "खैर (Khair)", "अतरौली (Atrauli)", "इगलास (Iglas)", "गभाना (Gabhana)"],
+      "मुरादाबाद (Moradabad)": ["मुरादाबाद सदर (Sadar)", "बिलारी (Bilari)", "ठाकुरद्वारा (Thakurdwara)", "कांठ (Kanth)"],
+      "सहारनपुर (Saharanpur)": ["सहारनपुर सदर (Sadar)", "देवबंद (Deoband)", "नकुड़ (Nakur)", "बेहट (Behat)", "रामपुर मनिहारान (Rampur Maniharan)"],
+      "आजमगढ़ (Azamgarh)": ["सदर (Sadar)", "निजामाबाद (Nizamabad)", "फूलपुर (Phulpur)", "लालगंज (Lalganj)", "सगड़ी (Sagri)", "मेंहनगर (Mehnagar)", "बूढ़नपुर (Burhanpur)"],
+      "जौनपुर (Jaunpur)": ["सदर (Sadar)", "मछलीशहर (Machhlishahr)", "शाहगंज (Shahganj)", "केराकत (Kerakat)", "मड़ियाहूं (Mariahu)", "बदलापुर (Badlapur)"],
+      "सुल्तानपुर (Sultanpur)": ["सदर (Sadar)", "कादीपुर (Kadipur)", "लंभुआ (Lambhua)", "जयसिंहपुर (Jaisinghpur)", "बल्दीराय (Baldirai)"],
+      "सीतापुर (Sitapur)": ["सदर (Sadar)", "बिसवां (Biswan)", "मिश्रिख (Misrikh)", "सिधौली (Sidhauli)", "लहरपुर (Laharpur)", "महमूदाबाद (Mahmudabad)"]
+    };
+
+    // Safely initialize cascading address dropdowns
+    function initAddressDropdowns() {
+      const districtSelect = document.getElementById('app-district');
+      const subdistrictSelect = document.getElementById('app-subdistrict');
+      const villageSelect = document.getElementById('app-village');
+      const customVillageWrapper = document.getElementById('custom-village-wrapper');
+      const customVillageInput = document.getElementById('app-custom-village');
+
+      if (!districtSelect || !subdistrictSelect || !villageSelect) return;
+
+      // Populate all 75 districts immediately (avoid duplicates if re-run)
+      districtSelect.innerHTML = '<option value="">-- जिला चुनें (Select District) --</option>';
+      upDistricts.forEach(dist => {
+        const opt = document.createElement('option');
+        opt.value = dist;
+        opt.textContent = dist;
+        districtSelect.appendChild(opt);
+      });
+      districtSelect.disabled = false;
+
+      // When District changes -> Populate & enable Sub-Districts / Tehsils
+      districtSelect.addEventListener('change', function() {
+        const selectedDist = this.value;
+        subdistrictSelect.innerHTML = '<option value="">-- तहसील / उप-जिला चुनें --</option>';
+        villageSelect.innerHTML = '<option value="">-- पहले तहसील चुनें --</option>';
+        villageSelect.disabled = true;
+        villageSelect.classList.add('bg-slate-100');
+        villageSelect.classList.remove('bg-white');
+        if (customVillageWrapper) customVillageWrapper.classList.add('hidden');
+        if (customVillageInput) {
+          customVillageInput.required = false;
+          customVillageInput.value = '';
+        }
+
+        if (!selectedDist) {
+          subdistrictSelect.disabled = true;
+          subdistrictSelect.classList.add('bg-slate-100');
+          subdistrictSelect.classList.remove('bg-white');
+          return;
+        }
+
+        const shortName = selectedDist.split(' (')[0];
+        const tehsils = specificTehsils[selectedDist] || [
+          `${shortName} सदर (Sadar)`,
+          `पूर्वी ${shortName} (East)`,
+          `पश्चिमी ${shortName} (West)`,
+          `उत्तरी ${shortName} (North)`,
+          `दक्षिणी ${shortName} (South)`
+        ];
+
+        tehsils.forEach(t => {
+          const opt = document.createElement('option');
+          opt.value = t;
+          opt.textContent = t;
+          subdistrictSelect.appendChild(opt);
+        });
+
+        subdistrictSelect.disabled = false;
+        subdistrictSelect.classList.remove('bg-slate-100');
+        subdistrictSelect.classList.add('bg-white');
+      });
+
+      // When Sub-District changes -> Populate & enable Villages / Towns
+      subdistrictSelect.addEventListener('change', function() {
+        const selectedTehsil = this.value;
+        villageSelect.innerHTML = '<option value="">-- ग्राम / नगर / वार्ड चुनें --</option>';
+        if (customVillageWrapper) customVillageWrapper.classList.add('hidden');
+        if (customVillageInput) {
+          customVillageInput.required = false;
+          customVillageInput.value = '';
+        }
+
+        if (!selectedTehsil) {
+          villageSelect.disabled = true;
+          villageSelect.classList.add('bg-slate-100');
+          villageSelect.classList.remove('bg-white');
+          return;
+        }
+
+        const tehsilName = selectedTehsil.split(' (')[0];
+        const villages = [
+          `${tehsilName} मुख्य बाजार / नगर क्षेत्र`,
+          `रामपुर (${tehsilName})`,
+          `शिवपुर (${tehsilName})`,
+          `किशनपुर (${tehsilName})`,
+          `नया पुरवा (${tehsilName})`,
+          `अन्य (स्वयं लिखें)`
+        ];
+
+        villages.forEach(v => {
+          const opt = document.createElement('option');
+          opt.value = v;
+          opt.textContent = v;
+          villageSelect.appendChild(opt);
+        });
+
+        villageSelect.disabled = false;
+        villageSelect.classList.remove('bg-slate-100');
+        villageSelect.classList.add('bg-white');
+      });
+
+      // Toggle manual input when "अन्य (स्वयं लिखें)" is selected
+      villageSelect.addEventListener('change', function() {
+        if (this.value.startsWith('अन्य')) {
+          if (customVillageWrapper) customVillageWrapper.classList.remove('hidden');
+          if (customVillageInput) {
+            customVillageInput.required = true;
+            customVillageInput.focus();
+          }
+        } else {
+          if (customVillageWrapper) customVillageWrapper.classList.add('hidden');
+          if (customVillageInput) {
+            customVillageInput.required = false;
+            customVillageInput.value = '';
+          }
+        }
+      });
+    }
+
+    // 1. Eligibility Checker Logic
+    function setupEligibilityForm() {
+      const eligForm = document.getElementById('eligibility-form');
+      if (!eligForm) return;
+
+      eligForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        const age = parseInt(document.getElementById('elig-age').value, 10);
+        const state = document.getElementById('elig-state').value;
+        const marital = document.getElementById('elig-marital').value;
+        const idproof = document.getElementById('elig-idproof').value;
+        const family = document.getElementById('elig-family').value;
+        const dahej = document.getElementById('elig-dahej').value;
+        const resultEl = document.getElementById('eligibility-result');
+        if (!resultEl) return;
+
+        const reasons = [];
+        if (isNaN(age) || age < 21) reasons.push('न्यूनतम आयु 21 वर्ष पूर्ण होनी चाहिए।');
+        if (state !== 'UP') reasons.push('आवेदक उत्तर प्रदेश का स्थायी निवासी होना चाहिए।');
+        if (marital !== 'Unmarried') reasons.push('केवल अविवाहित आवेदक ही पात्र हैं।');
+        if (idproof !== 'Yes') reasons.push('वैध पहचान पत्र (आधार/मतदाता पहचान पत्र) अनिवार्य है।');
+        if (family !== 'First') reasons.push('एक परिवार से केवल एक ही आवेदन स्वीकार्य है।');
+        if (dahej !== 'Zero') reasons.push('दहेज-मुक्त विवाह की स्व-घोषणा अनिवार्य है।');
+
+        resultEl.classList.remove('hidden', 'bg-green-50', 'border-green-300', 'text-green-900', 'bg-red-50', 'border-red-300', 'text-red-900');
+
+        if (reasons.length === 0) {
+          resultEl.classList.add('bg-green-50', 'border-green-300', 'text-green-900');
+          resultEl.innerHTML = '<strong>पात्र (Eligible):</strong> बधाई हो! आप मुख्यमंत्री बराबर लग्न अभियान मदद योजना (CM BALAM) में ऑनलाइन आवेदन करने के लिए पूर्णतः पात्र हैं। कृपया नीचे आवेदन फॉर्म भरें।';
+        } else {
+          resultEl.classList.add('bg-red-50', 'border-red-300', 'text-red-900');
+          resultEl.innerHTML = '<strong>अपात्र (Not Eligible):</strong> निम्नलिखित कारणों से आप वर्तमान में पात्र नहीं हैं:<ul class="list-disc pl-5 mt-2 space-y-1">' + reasons.map(r => `<li>${r}</li>`).join('') + '</ul>';
+        }
+      });
+    }
+
+    // 2. Online Application Form Logic (Safe DOM & Error Handling)
+    let sessionApplication = null;
+
+    function loadSavedApplication() {
+      try {
+        const saved = localStorage.getItem('cm_balam_last_app');
+        if (saved) {
+          sessionApplication = JSON.parse(saved);
+        }
+      } catch (err) {
+        // Ignore storage restrictions
+      }
+    }
+
+    function setupApplicationForm() {
+      const appForm = document.getElementById('application-form');
+      if (!appForm) return;
+
+      appForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+
+        const getVal = (id, fallback = '') => {
+          const el = document.getElementById(id);
+          return el ? el.value.trim() : fallback;
+        };
+
+        const errorBox = document.getElementById('form-error');
+        if (errorBox) {
+          errorBox.classList.add('hidden');
+          errorBox.textContent = '';
+        }
+
+        const name = getVal('app-name');
+        const father = getVal('app-father');
+        const age = getVal('app-age');
+        const mobile = getVal('app-mobile');
+        const education = getVal('app-education', 'उल्लेखित नहीं');
+        const income = getVal('app-income', 'उल्लेखित नहीं');
+        const talent = getVal('app-talent', 'उल्लेखित नहीं');
+
+        const stateEl = document.getElementById('app-state');
+        const state = (stateEl && stateEl.options && stateEl.selectedIndex >= 0)
+          ? stateEl.options[stateEl.selectedIndex].text
+          : 'उत्तर प्रदेश (Uttar Pradesh)';
+
+        const district = getVal('app-district');
+        const subdistrict = getVal('app-subdistrict');
+        let village = getVal('app-village');
+        const customVillage = getVal('app-custom-village');
+
+        if (village.startsWith('अन्य')) {
+          village = customVillage || '';
+        }
+
+        if (!name || !father || !age || !mobile || !district || !subdistrict || !village) {
+          if (errorBox) {
+            errorBox.textContent = 'कृपया सभी अनिवार्य विवरण और स्थायी पता (जिला, तहसील, ग्राम/नगर) सही-सही भरें।';
+            errorBox.classList.remove('hidden');
+          }
+          return;
+        }
+
+        const randomNum = Math.floor(10000 + Math.random() * 90000);
+        const regNo = `CMBALAM-2026-${randomNum}`;
+
+        const submittedAt = new Date().toLocaleString('hi-IN', {
+          timeZone: 'Asia/Kolkata',
+          day: '2-digit',
+          month: 'long',
+          year: 'numeric',
+          hour: '2-digit',
+          minute: '2-digit',
+          hour12: true
+        });
+
+        sessionApplication = {
+          regNo,
+          name,
+          father,
+          age,
+          mobile,
+          education,
+          income,
+          district,
+          subdistrict,
+          village,
+          state,
+          talent,
+          submittedAt
+        };
+
+        try {
+          localStorage.setItem('cm_balam_last_app', JSON.stringify(sessionApplication));
+        } catch (err) {
+          // Ignore storage restrictions
+        }
+
+        const setText = (id, text) => {
+          const el = document.getElementById(id);
+          if (el) el.textContent = text;
+        };
+
+        setText('slip-reg-no', regNo);
+        setText('slip-datetime', submittedAt);
+        setText('slip-name', name);
+        setText('slip-father', `पिता: ${father}`);
+        setText('slip-age-mob', `${age} वर्ष | मो. ${mobile}`);
+        setText('slip-edu-income', `${education} • ${income}`);
+        setText('slip-talent', talent);
+        setText('slip-address', `ग्राम/नगर: ${village}, तहसील: ${subdistrict}, जिला: ${district}, राज्य: ${state}`);
+
+        const card = document.getElementById('receipt-section');
+        if (card) {
+          card.classList.remove('hidden');
+          card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      });
+    }
+
+    function trackCurrentApplication() {
+      const regNoEl = document.getElementById('slip-reg-no');
+      const statusInput = document.getElementById('status-input');
+      const statusForm = document.getElementById('status-form');
+      if (regNoEl && statusInput && statusForm) {
+        statusInput.value = regNoEl.textContent.trim();
+        statusForm.dispatchEvent(new Event('submit', { cancelable: true, bubbles: true }));
+        const trackerSection = document.getElementById('status-tracker');
+        if (trackerSection) {
+          trackerSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      }
+    }
+
+    function resetApplicationForm() {
+      const appForm = document.getElementById('application-form');
+      const card = document.getElementById('receipt-section');
+      const subdistrictSelect = document.getElementById('app-subdistrict');
+      const villageSelect = document.getElementById('app-village');
+      const customVillageWrapper = document.getElementById('custom-village-wrapper');
+      const customVillageInput = document.getElementById('app-custom-village');
+
+      if (appForm) appForm.reset();
+      if (card) card.classList.add('hidden');
+      if (subdistrictSelect) {
+        subdistrictSelect.innerHTML = '<option value="">-- पहले जिला चुनें --</option>';
+        subdistrictSelect.disabled = true;
+        subdistrictSelect.classList.add('bg-slate-100');
+        subdistrictSelect.classList.remove('bg-white');
+      }
+      if (villageSelect) {
+        villageSelect.innerHTML = '<option value="">-- पहले तहसील चुनें --</option>';
+        villageSelect.disabled = true;
+        villageSelect.classList.add('bg-slate-100');
+        villageSelect.classList.remove('bg-white');
+      }
+      if (customVillageWrapper) customVillageWrapper.classList.add('hidden');
+      if (customVillageInput) {
+        customVillageInput.required = false;
+        customVillageInput.value = '';
+      }
+
+      const applySection = document.getElementById('apply');
+      if (applySection) {
+        applySection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    // 3. Application Status Tracker Logic ('आवेदन स्थिति जांचें')
+    function setupStatusTracker() {
+      const statusForm = document.getElementById('status-form');
+      if (!statusForm) return;
+
+      statusForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        const query = document.getElementById('status-input').value.trim();
+        if (!query) return;
+
+        const isSessionMatch = sessionApplication &&
+          (query.toUpperCase() === sessionApplication.regNo.toUpperCase() || query === sessionApplication.mobile);
+
+        document.getElementById('track-ref-id').textContent = isSessionMatch ? sessionApplication.regNo : query.toUpperCase();
+        document.getElementById('track-applicant-name').textContent = isSessionMatch
+          ? `आवेदक: ${sessionApplication.name} (${sessionApplication.district})`
+          : `स्थिति विवरण: पंजीकृत संदर्भ संख्या`;
+
+        const completedSteps = isSessionMatch ? 2 : ((query.length % 3) + 2);
+
+        const steps = [
+          {
+            title: "1. आवेदन प्राप्त (Application Received)",
+            remark: "आपका ऑनलाइन आवेदन पोर्टल पर सफलतापूर्वक दर्ज कर लिया गया है।"
+          },
+          {
+            title: "2. प्रारंभिक जांच (Initial Screening)",
+            remark: "आवेदन में दर्ज मूलभूत विवरण एवं पात्रता मानदंडों की प्रारंभिक समीक्षा की जा रही है।"
+          },
+          {
+            title: "3. दस्तावेज़ सत्यापन (Document Verification)",
+            remark: "पहचान पत्र, आयु प्रमाण एवं स्थायी निवास विवरण का आधिकारिक मिलान प्रक्रियाधीन है।"
+          },
+          {
+            title: "4. क्षेत्रीय सत्यापन (Field Verification)",
+            remark: "संबंधित तहसील/उप-जिला स्तर पर आवेदक के स्थायी पते एवं विवरण का सत्यापन प्रस्तावित है।"
+          },
+          {
+            title: "5. अंतिम स्वीकृति (Final Approval)",
+            remark: "सभी सत्यापन चरण पूर्ण होने पर अंतिम स्वीकृति एवं सूचना जारी की जाएगी।"
+          }
+        ];
+
+        const stepperEl = document.getElementById('status-stepper');
+        stepperEl.innerHTML = steps.map((step, idx) => {
+          const isDone = idx < completedSteps;
+          const isCurrent = idx === completedSteps;
+          const dotClass = isDone
+            ? "bg-indiaGreen text-white border-indiaGreen"
+            : isCurrent
+              ? "bg-saffron text-white border-saffron animate-pulse"
+              : "bg-slate-200 text-slate-500 border-slate-300";
+          const badgeText = isDone ? "पूर्ण (Completed)" : isCurrent ? "प्रक्रियाधीन (In Progress)" : "लंबित (Pending)";
+          const badgeClass = isDone
+            ? "bg-green-100 text-indiaGreen"
+            : isCurrent
+              ? "bg-orange-100 text-saffron"
+              : "bg-slate-100 text-slate-500";
+
+          return `
+            <div class="flex items-start gap-3.5">
+              <div class="w-8 h-8 rounded-full border-2 flex items-center justify-center font-bold text-xs shrink-0 ${dotClass}">
+                ${isDone ? "✓" : idx + 1}
+              </div>
+              <div class="flex-1 bg-slate-50 border border-slate-200 rounded-xl p-3.5">
+                <div class="flex flex-wrap justify-between items-center gap-2">
+                  <h4 class="font-bold text-govNavy text-sm">${step.title}</h4>
+                  <span class="text-[11px] font-bold px-2 py-0.5 rounded-full ${badgeClass}">${badgeText}</span>
+                </div>
+                <p class="text-xs text-slate-600 mt-1">${step.remark}</p>
+              </div>
+            </div>
+          `;
+        }).join('');
+
+        const resultEl = document.getElementById('status-result');
+        resultEl.classList.remove('hidden');
+        resultEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      });
+    }
+
+    // 4. Shubh Tithi / Muhurat Calculator Logic
+    function setupMuhuratForm() {
+      const muhForm = document.getElementById('muhurat-form');
+      if (!muhForm) return;
+
+      muhForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        const name = document.getElementById('muh-name').value.trim();
+        const rashi = document.getElementById('muh-rashi').value;
+        const season = document.getElementById('muh-season').value;
+        const preference = document.getElementById('muh-preference').value;
+
+        let monthText = "नवंबर 2026 - फरवरी 2027 (शीतकालीन अवधि)";
+        let timeText = "सांयकालीन / रात्रिकालीन शुभ मुहूर्त (18:30 - 22:30)";
+        if (season === 'spring') {
+          monthText = "अप्रैल 2027 - जून 2027 (वसंत एवं ग्रीष्म अवधि)";
+          timeText = "प्रातःकालीन / रात्रिकालीन शुभ अवधि";
+        } else if (season === 'monsoon') {
+          monthText = "जुलाई 2027 - अक्टूबर 2027 (शरद / वर्षा अवधि)";
+          timeText = "दिन एवं सांयकालीन अनुकूल समय";
+        }
+
+        let budgetTip = "पारंपरिक समारोह हेतु उचित स्थान एवं अतिथि व्यवस्था पूर्व से सुनिश्चित करें।";
+        if (preference === 'simple') {
+          budgetTip = "सादा एवं मितव्ययी पारिवारिक समारोह हेतु सीमित अतिथि सूची अनुकूल रहेगी।";
+        } else if (preference === 'registered') {
+          budgetTip = "पंजीकृत विवाह हेतु आवश्यक पहचान एवं गवाहों के दस्तावेज़ पूर्व में तैयार रखें।";
+        }
+
+        const remark = "यह तिथि विवरण केवल प्रारंभिक योजना बनाने के उद्देश्य से प्रस्तुत है। अंतिम तिथि निर्धारण दोनों परिवारों की सहमति एवं पारंपरिक गणना के आधार पर किया जाना उचित रहेगा।";
+
+        document.getElementById('cert-name-rashi').textContent = `${name} (${rashi})`;
+        document.getElementById('cert-month').textContent = monthText;
+        document.getElementById('cert-time').textContent = timeText;
+        document.getElementById('cert-budget').textContent = budgetTip;
+        document.getElementById('cert-remark').textContent = remark;
+
+        const certEl = document.getElementById('muhurat-certificate');
+        certEl.classList.remove('hidden');
+        certEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      });
+    }
+
+    // 5. Copy Registration Number Helper
+    function copyRegNo() {
+      const regText = document.getElementById('slip-reg-no').textContent.trim();
+      const tempInput = document.createElement('input');
+      tempInput.value = regText;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+        const toast = document.getElementById('copy-toast');
+        if (toast) {
+          toast.classList.remove('hidden');
+          setTimeout(() => toast.classList.add('hidden'), 2500);
+        }
+      } catch (err) {
+        // Silent fallback
+      }
+      document.body.removeChild(tempInput);
+    }
+
+    // 6. Info Pages Modal Data & Handlers
+    const infoPagesData = {
+      about: {
+        title: "हमारे बारे में — CM BALAM Yojana Portal",
+        content: `
+          <p class="font-medium text-govNavy text-base">
+            <strong>CM BALAM Yojana (मुख्यमंत्री बराबर लग्न अभियान मदद योजना)</strong> एक समर्पित ऑनलाइन पोर्टल है, जिसे उत्तर प्रदेश के नागरिकों के लिए सामाजिक कल्याण, आवेदन प्रबंधन और जानकारी के आदान-प्रदान की प्रक्रिया को सरल, पारदर्शी और डिजिटल बनाने के उद्देश्य से तैयार किया गया है।
+          </p>
+          <div class="bg-blue-50 border border-blue-200 rounded-xl p-4 sm:p-5">
+            <h4 class="font-bold text-govNavy mb-2.5">हमारा उद्देश्य:</h4>
+            <ul class="list-disc pl-5 space-y-2 text-sm text-slate-700">
+              <li>उत्तर प्रदेश के सभी 75 जिलों, तहसीलों और ग्राम/नगर स्तर के आवेदकों को एक ही मंच पर सरल ऑनलाइन आवेदन की सुविधा प्रदान करना।</li>
+              <li>आवेदन स्थिति (Status Tracking) के माध्यम से प्रक्रिया के प्रत्येक चरण की स्पष्ट जानकारी देना।</li>
+              <li>नागरिकों के समय और संसाधनों की बचत करते हुए डिजिटल माध्यम से त्वरित और व्यवस्थित सेवा उपलब्ध कराना।</li>
+            </ul>
+          </div>
+          <p class="text-sm text-slate-600">
+            इस पोर्टल पर आप अपनी पात्रता की जांच कर सकते हैं, ऑनलाइन आवेदन फॉर्म भर सकते हैं, पावती रसीद (Acknowledgment Receipt) डाउनलोड कर सकते हैं और अपनी आवेदन संख्या से स्थिति ट्रैक कर सकते हैं।
+          </p>
+        `
+      },
+      privacy: {
+        title: "गोपनीयता नीति (Privacy Policy)",
+        content: `
+          <p class="text-xs font-semibold text-slate-500 uppercase tracking-wider">अंतिम अपडेट: दिसंबर 2026</p>
+          <p>हम आपकी गोपनीयता का सम्मान करते हैं और आपकी व्यक्तिगत जानकारी की सुरक्षा के लिए प्रतिबद्ध हैं।</p>
+          <div class="space-y-3">
+            <div class="bg-slate-50 border border-slate-200 rounded-xl p-4">
+              <h4 class="font-bold text-govNavy mb-1">1. हम कौन-सी जानकारी एकत्र करते हैं:</h4>
+              <p class="text-sm">जब आप पोर्टल पर आवेदन फॉर्म भरते हैं, तो हम आपका नाम, पिता का नाम, मोबाइल नंबर, ईमेल पता, जन्मतिथि, शैक्षिक योग्यता, व्यवसाय, आय विवरण और स्थायी पता (राज्य, जिला, तहसील, ग्राम/नगर) जैसी जानकारी एकत्र कर सकते हैं।</p>
+            </div>
+            <div class="bg-slate-50 border border-slate-200 rounded-xl p-4">
+              <h4 class="font-bold text-govNavy mb-1">2. जानकारी का उपयोग:</h4>
+              <ul class="list-disc pl-5 space-y-1 text-sm">
+                <li>आपके आवेदन को प्रोसेस करने और यूनिक आवेदन संख्या (Application ID) जनरेट करने के लिए।</li>
+                <li>आवेदन की स्थिति (Status) दिखाने और पावती रसीद (Acknowledgment Receipt) प्रदान करने के लिए।</li>
+                <li>पोर्टल की कार्यप्रणाली और उपयोगकर्ता अनुभव को बेहतर बनाने के लिए।</li>
+              </ul>
+            </div>
+            <div class="bg-slate-50 border border-slate-200 rounded-xl p-4">
+              <h4 class="font-bold text-govNavy mb-1">3. डेटा सुरक्षा:</h4>
+              <p class="text-sm">आपकी व्यक्तिगत जानकारी को किसी भी तृतीय पक्ष (Third Party) को बेचा या अनधिकृत रूप से साझा नहीं किया जाता है। डेमो या लोकल स्टोरेज मोड में भरा गया डेटा केवल आपके अपने ब्राउज़र में अस्थायी रूप से सुरक्षित रहता है।</p>
+            </div>
+          </div>
+        `
+      },
+      disclaimer: {
+        title: "अस्वीकरण (Disclaimer)",
+        content: `
+          <div class="bg-amber-50 border-l-4 border-amber-500 rounded-r-xl p-4">
+            <p class="font-semibold text-amber-900">
+              इस वेबसाइट पर उपलब्ध कराई गई सभी जानकारी, ऑनलाइन फॉर्म, पावती रसीदें, पात्रता जांच और आवेदन स्थिति ट्रैकर केवल <strong>मनोरंजन, सूचनात्मक एवं डेमो (प्रदर्शन) उद्देश्य</strong> के लिए हैं।
+            </p>
+          </div>
+          <ul class="list-disc pl-5 space-y-2 text-sm text-slate-700 mt-2">
+            <li>यह किसी भी आधिकारिक केंद्र या राज्य सरकार की वेबसाइट नहीं है और न ही किसी सरकारी विभाग, मंत्रालय या आधिकारिक योजना से संबद्ध है।</li>
+            <li>इस पोर्टल पर जनरेट होने वाली <strong>आवेदन संख्या (CMBALAM-2026-XXXXX)</strong> या पावती रसीद का कोई कानूनी या आधिकारिक सरकारी मूल्य नहीं है।</li>
+            <li>इस वेबसाइट का उद्देश्य केवल एक डिजिटल पोर्टल का मॉडल/डेमो प्रदर्शित करना है। कृपया किसी भी वास्तविक सरकारी योजना के आवेदन के लिए केवल संबंधित विभाग के आधिकारिक <strong>.gov.in</strong> पोर्टल का ही उपयोग करें।</li>
+          </ul>
+        `
+      },
+      terms: {
+        title: "नियम एवं शर्तें (Terms & Conditions)",
+        content: `
+          <p class="text-sm text-slate-600">इस पोर्टल का उपयोग करके आप निम्नलिखित नियमों और शर्तों से सहमत होते हैं:</p>
+          <ol class="space-y-3 mt-2 text-sm">
+            <li class="p-3.5 bg-slate-50 border border-slate-200 rounded-xl">
+              <strong class="text-govNavy block mb-0.5">1. सही जानकारी:</strong>
+              उपयोगकर्ता द्वारा फॉर्म में भरी गई किसी भी जानकारी की पूरी ज़िम्मेदारी स्वयं उपयोगकर्ता की होगी।
+            </li>
+            <li class="p-3.5 bg-slate-50 border border-slate-200 rounded-xl">
+              <strong class="text-govNavy block mb-0.5">2. दुरुपयोग पर रोक:</strong>
+              इस वेबसाइट, इसके नाम, या यहाँ से जनरेट हुई किसी भी रसीद का उपयोग किसी व्यक्ति को गुमराह करने, धोखाधड़ी करने या किसी गैर-कानूनी गतिविधि के लिए करना सख्त मना है।
+            </li>
+            <li class="p-3.5 bg-slate-50 border border-slate-200 rounded-xl">
+              <strong class="text-govNavy block mb-0.5">3. बौद्धिक संपदा:</strong>
+              इस वेबसाइट की सामग्री और डिज़ाइन का अनधिकृत कॉपी या व्यावसायिक उपयोग बिना अनुमति के न किया जाए।
+            </li>
+            <li class="p-3.5 bg-slate-50 border border-slate-200 rounded-xl">
+              <strong class="text-govNavy block mb-0.5">4. बदलाव का अधिकार:</strong>
+              पोर्टल संचालक बिना किसी पूर्व सूचना के वेबसाइट की सामग्री, डिज़ाइन, सुविधाओं या नियमों में बदलाव करने का अधिकार सुरक्षित रखता है।
+            </li>
+          </ol>
+        `
+      },
+      contact: {
+        title: "संपर्क करें (Contact Us)",
+        content: `
+          <p class="text-sm text-slate-600">यदि इस पोर्टल, इसके किसी फ़ीचर, या जानकारी के संबंध में आपका कोई प्रश्न, सुझाव या शिकायत है, तो आप हमसे नीचे दिए गए माध्यमों से संपर्क कर सकते हैं:</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-3 text-sm">
+            <div class="bg-blue-50 border border-blue-200 rounded-xl p-4">
+              <span class="text-xs text-slate-500 block font-semibold">ईमेल (Email)</span>
+              <span class="font-bold text-govNavy text-base">support@aapkiwebsite.com</span>
+            </div>
+            <div class="bg-green-50 border border-green-200 rounded-xl p-4">
+              <span class="text-xs text-slate-500 block font-semibold">सहायता समय (Support Hours)</span>
+              <span class="font-bold text-indiaGreen">सोमवार से शनिवार, सुबह 10:00 बजे से शाम 6:00 बजे तक</span>
+            </div>
+            <div class="sm:col-span-2 bg-slate-50 border border-slate-200 rounded-xl p-4">
+              <span class="text-xs text-slate-500 block font-semibold">स्थान (Location)</span>
+              <span class="font-bold text-govNavy">उत्तर प्रदेश, भारत</span>
+            </div>
+          </div>
+          <p class="text-sm text-slate-600 mt-3">हमें आपके सुझावों और प्रतिक्रिया का इंतज़ार रहेगा।</p>
+        `
+      }
+    };
+
+    function openInfoModal(pageKey) {
+      const data = infoPagesData[pageKey];
+      const modal = document.getElementById('info-modal');
+      const titleEl = document.getElementById('info-modal-title');
+      const bodyEl = document.getElementById('info-modal-body');
+      if (!data || !modal || !titleEl || !bodyEl) return;
+
+      titleEl.textContent = data.title;
+      bodyEl.innerHTML = data.content;
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+
+      if (window.lucide && typeof lucide.createIcons === 'function') {
+        lucide.createIcons();
+      }
+    }
+
+    function closeInfoModal() {
+      const modal = document.getElementById('info-modal');
+      if (!modal) return;
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    // Close modal when clicking outside dialog or pressing Escape
+    document.addEventListener('click', function(e) {
+      const modal = document.getElementById('info-modal');
+      if (modal && e.target === modal) {
+        closeInfoModal();
+      }
+    });
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape') {
+        closeInfoModal();
+      }
+    });
+
+    // Initialize everything cleanly on DOMContentLoaded
+    document.addEventListener('DOMContentLoaded', function() {
+      initAddressDropdowns();
+      setupEligibilityForm();
+      loadSavedApplication();
+      setupApplicationForm();
+      setupStatusTracker();
+      setupMuhuratForm();
+      if (window.lucide && typeof lucide.createIcons === 'function') {
+        lucide.createIcons();
+      }
+    });
+  </script>
+</body>
+</html>
